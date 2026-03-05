@@ -1,0 +1,22 @@
+/*use ../reset-alt.css file path*/
+
+*{
+  box-sizing:border-box;
+  font-size: 100%;
+  font:inherit;
+}
+
+html {
+	height: 100%; /*fallback for older browsers. Without this setting, the body below cannot achieve 100% height.*/
+	height:100vh; /*Overrides 100% height in modern browsers and uses the viewport's height.*/
+}
+body {
+	height:auto; /*Allows content to grow beyond the page without overflow*/
+	width:auto; /*Allows the same as above*/
+	min-height: 100%; /*Starts page with 100% height. Fallback for older browsers*/
+	min-height: 100vh; /*Starts page with 100% height. Uses viewport height.*/
+	overflow-y: scroll; /*Optional: Adds empty scroller to the right margin in case content grows vertically, creating a scrollbar. Browser calculates width before scrollbar appears, avoiding page content shifting.*/
+	margin: 0;
+	padding: 0;
+	/*background: yellow; for testing reasons*/
+}
