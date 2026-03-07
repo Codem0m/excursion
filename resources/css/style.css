@@ -1,13 +1,10 @@
 body {
     background-color: black;
-}
-
-p {
-    text-align: center;
     color: white;
+    text-align: center;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-
 }
+
 
 .header-text {
     font-weight: normal;
